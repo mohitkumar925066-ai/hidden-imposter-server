@@ -1,0 +1,12 @@
+{
+  "name": "hidden-imposter-server",
+  "version": "1.0.0",
+  "description": "Multiplayer server for THE HIDDEN IMPOSTER",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
